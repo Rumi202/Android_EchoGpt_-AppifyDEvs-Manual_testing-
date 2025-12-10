@@ -26,7 +26,7 @@ The testing effort covered critical areas of the EchoGPT.live platform:
 |
 ## ⚠️ Defects and Key Findings
 
-A total of **11 defects** were identified across both scripted and exploratory testing.
+A total of **11 defects** identified across both scripted and exploratory testing.
 
  **Total Defects Found:** 11 
 **Scripted Defects:** 6 (all rated as **High/Critical**)
