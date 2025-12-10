@@ -1,12 +1,12 @@
-# 💬 EchoGPT.live AI Chat Platform - QA Testing Summary
+#  EchoGPT.live AI Chat Platform - QA Testing Summary
 
-## 🚀 Project Overview
+## Project Overview
 
 This repository contains the Quality Assurance (QA) documentation and summary reports detailing the recent testing cycle for the **EchoGPT.live AI Chat Platform**
 
 The testing scope was designed to verify the stability and functionality of the core application features, focusing specifically on functional correctness, subscription management, and cross-platform compatibility.
 
-## 📋 Testing Scope and Metrics
+##  Testing Scope and Metrics
 
 The testing effort covered critical areas of the EchoGPT.live platform:
 
@@ -23,7 +23,7 @@ The testing effort covered critical areas of the EchoGPT.live platform:
 | **Exploratory Testing** | 45 minutes |
 | **Overall Pass Rate** | **77.8%** 
 |
-## ⚠️ Defects and Key Findings
+##  Defects and Key Findings
 
 A total of **11 defects** identified across both scripted and exploratory testing.
 
