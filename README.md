@@ -12,7 +12,6 @@ The testing effort covered critical areas of the EchoGPT.live platform:
 
 **Functional Testing:** Verification of all user workflows and interactions.
 **Compatibility Testing:** Checking performance and display across different environments (e.g., browsers/devices).
-**Subscription Features:** Testing payment, renewal, and feature access based on subscription tiers.
 **Core AI Features:** Validation of the main artificial intelligence chat functionalities.
 
 ### Execution Summary
